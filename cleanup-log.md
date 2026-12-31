@@ -1,6 +1,6 @@
 # Bài 6: Nhật ký giao agent dọn src/pricing.js từng bước
 
-- Họ tên: ...
+- Họ tên: TranQuangDuy
 - Lớp: CNTT4
 - Mô hình agent hiển thị trong ô trò chuyện của Antigravity (ghi "không thấy" nếu không có, ghi "tự dọn tay" nếu hết lượt): không thấy (không dùng Antigravity; thực hiện qua Copilot SDK trong VS Code).
 - Mô hình quyền đang chọn (Request Review, Auto hay Turbo): không áp dụng (không dùng Antigravity).
